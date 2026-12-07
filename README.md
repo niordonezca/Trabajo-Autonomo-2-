@@ -42,6 +42,7 @@ También utilicé diferentes formas de generar la opción aleatoria de la comput
 2. Abrir el archivo en Visual Studio Code.
 3. Ejecutar el programa.
 4. Seguir las instrucciones que aparecen en la consola.
+5. Escribir todas las respuestas en minúsculas para que el programa pueda reconocerlas correctamente.
 
 ## Conclusión
 
