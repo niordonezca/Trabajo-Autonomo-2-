@@ -1,4 +1,4 @@
-# Piedra, papel o tijera
+ Piedra, papel o tijera
 
 # Descripción del proyecto
 
