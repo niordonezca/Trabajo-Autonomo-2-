@@ -18,7 +18,7 @@ while jugar_de_nuevo == "si" or jugar_de_nuevo == "sí" or jugar_de_nuevo == "s"
     # El ciclo se repite mientras la opción ingresada no sea válida
     # El operador and permite comprobar las tres condiciones
     while jugador != "piedra" and jugador != "papel" and jugador != "tijera":
-        print("La opcion no es válida")
+        print("La opcion no es válida, intente nuevamente")
         jugador = input("Elige una opcion [piedra, papel, tijera]: ")
 
     # random.choice selecciona al azar un elemento de la lista
