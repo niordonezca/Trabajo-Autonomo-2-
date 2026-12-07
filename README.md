@@ -1,6 +1,6 @@
- Piedra, papel o tijera
+# Piedra, papel o tijera
 
- Descripción del proyecto
+# Descripción del proyecto
 
 Este proyecto consiste en crear el juego de piedra, papel o tijera utilizando Python. El jugador escoge una de las tres opciones y la computadora selecciona una al azar. Después, el programa compara las dos opciones y muestra quién ganó o si hubo un empate.
 
