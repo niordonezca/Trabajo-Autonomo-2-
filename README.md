@@ -1,49 +1,99 @@
-# Piedra, papel o tijera
+# Proyecto Integrador - Piedra, Papel o Tijera
 
-# Descripción del proyecto
+## Datos generales
 
-Este proyecto consiste en crear el juego de piedra, papel o tijera utilizando Python. El jugador escoge una de las tres opciones y la computadora selecciona una al azar. Después, el programa compara las dos opciones y muestra quién ganó o si hubo un empate.
+- Universidad: Universidad Internacional del Ecuador (UIDE)
+- Estudiante: Nicolás Andrés Ordóñez Cajo
+- Materia: Lógica de Programación
+- Docente: MSc. Lilian Aman
+- Fecha: 13 de diciembre de 2026
 
-# Objetivo
+## Descripción del proyecto
 
-Desarrollar un juego sencillo y funcional, aplicando los conocimientos adquiridos sobre variables, condicionales y bucles.
+Este proyecto consiste en el desarrollo del juego Piedra, Papel o Tijera, utilizando el lenguaje de programación Python. El programa permite que el usuario juegue contra la computadora, la cual selecciona su opción de manera aleatoria.
 
-# Funcionalidades del programa
+Durante el desarrollo se realizaron diferentes diagramas para comprender y organizar el funcionamiento del programa antes de implementar el código.
 
-- Permitir al jugador escoger piedra, papel o tijera.
-- Comprobar que la opción ingresada sea válida.
-- Generar una opción aleatoria para la computadora.
-- Mostrar las opciones de ambos participantes.
-- Determinar el resultado de la partida.
-- Permitir al jugador continuar jugando o salir del programa.
+## Objetivo
 
-# Herramientas utilizadas
+Desarrollar un programa funcional aplicando los conocimientos adquiridos durante la materia de Lógica de Programación, utilizando estructuras condicionales, ciclos y estructuras de datos.
 
-- **Python:** para realizar el código del juego.
-- **Visual Studio Code:** para escribir y ejecutar el código.
-- **RAPTOR:** para crear el diagrama de flujo.
-- **GitHub:** para guardar los archivos del proyecto.
+## Funcionalidades
 
-# Desarrollo del programa
+- Seleccionar piedra, papel o tijera.
+- Validar las opciones ingresadas por el usuario.
+- Generar una elección aleatoria para la computadora.
+- Determinar si existe una victoria, derrota o empate.
+- Permitir jugar varias rondas.
+- Registrar los resultados de cada partida.
+- Mostrar el historial de partidas.
+- Presentar las estadísticas finales.
+- Finalizar el juego.
 
-Primero realicé el diagrama de flujo en RAPTOR para tener una idea más clara de cómo debía funcionar el juego. Después, trasladé esa lógica al código de Python.
+## Herramientas utilizadas
 
-Utilicé las condicionales if, elif y else para determinar el resultado de cada partida. También utilicé el bucle while para repetir las partidas y controlar que el usuario ingrese opciones válidas.
+- Python: desarrollo del programa.
+- Visual Studio Code: escritura y ejecución del código.
+- RAPTOR: diseño y ejecución del diagrama de flujo.
+- GitHub: almacenamiento y control de versiones del proyecto.
 
-# Mejoras realizadas
+## Conocimientos aplicados
 
-Durante el desarrollo del programa realicé algunos cambios para mejorar su funcionamiento, como agregar mensajes cuando el jugador ingresa una opción incorrecta y permitir que pueda jugar varias veces sin tener que ejecutar nuevamente el programa.
+Durante el desarrollo del programa se utilizaron:
 
-También utilicé diferentes formas de generar la opción aleatoria de la computadora, ya que RAPTOR y Python tienen distintas funciones para realizar este proceso.
+- Variables y operadores.
+- Entrada y salida de datos.
+- Estructuras condicionales if, elif y else.
+- Operadores lógicos and y or.
+- Ciclos while y for.
+- Validación de datos.
+- Generación de opciones aleatorias.
+- Tuplas, listas y diccionarios.
 
-# Cómo ejecutar el programa
+## Estructuras de datos
 
-1. Descargar el archivo de Python.
-2. Abrir el archivo en Visual Studio Code.
-3. Ejecutar el programa.
-4. Seguir las instrucciones que aparecen en la consola.
-5. Escribir todas las respuestas en minúsculas para que el programa pueda reconocerlas correctamente.
+En la versión final del programa se incorporaron las siguientes estructuras:
+
+- Tupla: almacena las tres opciones del juego.
+- Lista: guarda el historial de resultados de cada partida.
+- Diccionario: registra la cantidad de victorias, derrotas y empates.
+
+Estas estructuras permiten organizar mejor la información y presentar un resumen al finalizar el juego.
+
+## Diagramas del proyecto
+
+### Diagrama de casos de uso
+
+![Casos de uso](DIAGRAMA_CASOS_DE_USO.png)
+
+### Diagrama de arquitectura
+
+![Arquitectura](DIAGRAMA_ARQUITECTURA.png)
+
+### Diagrama de flujo
+
+El diagrama de flujo ejecutable se encuentra en el archivo DIAGRAMA_RAPTOR.rap.
+
+## Instrucciones de ejecución
+
+1. Descargar el archivo PIEDRA_PAPEL_TIJERA.py.
+2. Tener Python instalado en la computadora.
+3. Abrir el archivo en Visual Studio Code.
+4. Ejecutar el programa.
+5. Seguir las instrucciones que aparecen en la terminal.
+
+Las respuestas deben escribirse en minúsculas.
+
+## Impacto de la tecnología
+
+Este proyecto permite comprender cómo la programación puede utilizarse para desarrollar soluciones informáticas a partir de problemas sencillos. También demuestra la importancia de organizar la información, automatizar procesos y utilizar herramientas tecnológicas durante el desarrollo de software.
+
+## Limitaciones y posibles mejoras
+
+Actualmente, el juego funciona mediante la terminal y los resultados se almacenan únicamente durante la ejecución del programa.
+
+En el futuro se podría incorporar una interfaz gráfica, diferentes modos de juego y un sistema de almacenamiento permanente de los resultados.
 
 ## Conclusión
 
-Con este proyecto pude poner en práctica lo aprendido sobre las estructuras condicionales y repetitivas. También comprendí que realizar un diagrama de flujo antes de programar ayuda a organizar mejor las ideas y facilita el desarrollo del código.
+El desarrollo de este proyecto permitió aplicar los conocimientos adquiridos durante la materia. A través de las diferentes etapas se logró diseñar, programar y mejorar un juego funcional, comprendiendo la importancia de la planificación, la lógica de programación y las estructuras de datos.
